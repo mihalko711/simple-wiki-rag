@@ -1,4 +1,4 @@
-# Byte-compiled / optimized / DLL files
+# Byte-compile / optimized / DLL files
 __pycache__/
 *.py[codz]
 *$py.class
@@ -205,3 +205,9 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+
+# custom addition
+data/
+models/
+**.ipynb_checkpoints**
