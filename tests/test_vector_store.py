@@ -34,6 +34,12 @@ class MockEmbedderService(EmbedderServiceBase):
             embeddings.append(vec)
         return np.array(embeddings)
 
+    def encode_passages(self, texts: List[str]) -> np.ndarray:
+        return self.encode(texts)
+
+    def encode_queries(self, texts: List[str]) -> np.ndarray:
+        return self.encode(texts)
+
 
 @pytest.fixture
 def temp_db():

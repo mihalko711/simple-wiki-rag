@@ -331,7 +331,7 @@ class BatchProcessor:
             batch = all_chunks[i:i + self.batch_size]
             batch_texts = [chunk.text for chunk in batch]
 
-            embeddings = self.service.encode(batch_texts)
+            embeddings = self.service.encode_passages(batch_texts)
             embeddings_array = np.array(embeddings)
 
             metadata_list = [chunk.metadata for chunk in batch]
